@@ -1,14 +1,24 @@
-# people-focused-cybersecurity-projects
-My cybersecurity awareness articles, try to simplify technical jargon, making it easier to understand and implement, while keeping you entertained. At least once every month, I try to write articles that relate to real-life cybersecurity problems that people face or don't even know they do, while keeping them interested in the next lines.
+# People-Focused Cybersecurity Projects
 
+Security-awareness writing that translates technical concepts into practical guidance for everyday users.
 
- * Link to [articles](https://medium.com/@afukam)
- 
- 
-The articles spread across multiple topics and issues but some covered are: 
- * Email Security 
- * Phishing awareness campaigns
- * OSINT( Information willingly put out and how it can be dangerous)
- * Extra security... just to mention a few.
+## Topics
+- Email security and phishing awareness
+- Social engineering and suspicious messages
+- OSINT and the risks of oversharing
+- Passwords, authentication, and account protection
 
- 
+## Selected writing
+- [Email Analysis 101](https://afukamwrites.hashnode.dev/email-analysis-101)
+- [Email Security Policy](https://afukamwrites.hashnode.dev/if-i-were-to-build-an-email-security-policy)
+- [Password and Authentication Policy](https://afukamwrites.hashnode.dev/if-i-were-to-build-a-password-and-authentication-policy)
+- [Hashnode writing profile](https://afukamwrites.hashnode.dev/)
+- [Medium writing profile](https://medium.com/@afukam)
+
+## What this work demonstrates
+- Communicating security risks to non-specialist audiences
+- Explaining email and account-security concepts
+- Connecting technical controls to user behaviour
+- Producing educational security content
+
+These are educational articles, not formal organizational policies or compliance assessments.
